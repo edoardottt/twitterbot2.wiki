@@ -5,5 +5,6 @@
 | `python twitterbot2.py -v` | Print the version. |
 | `python twitterbot2.py -h` | Print help. |
 | `python twitterbot2.py -s USER` | It shows the statistics for the user `USER` (only user in the database, so the bots used). |
-| `python twitterbot2.py -s USER` | It shows the statistics for the user `USER` (only user in the database, so the bots used). |
-| `python twitterbot2.py -s USER` | It shows the statistics for the user `USER` (only user in the database, so the bots used). |
+| `python twitterbot2.py -oj USER` | It writes the statistics using JSON format for the user `USER` (`ALL` for all the users) in `twitterbot2-output/USER.json` |
+| `python twitterbot2.py -oc USER` | It writes the statistics using CSV format for the user `USER` (`ALL` for all the users) in `twitterbot2-output/USER.csv` |
+| `python twitterbot2.py -oh USER` | It writes the statistics using HTML format for the user `USER` (`ALL` for all the users) in `twitterbot2-output/USER.html` |
