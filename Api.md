@@ -1,1 +1,4 @@
-todo
+- `HOST:5000/api/tweets/<user>`
+- `HOST:5000/api/tweets/<user>`
+- `HOST:5000/api/tweets/<user>`
+- `HOST:5000/api/tweets/<user>`
