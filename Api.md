@@ -1,7 +1,17 @@
-- `HOST:5000/api/tweets/<user>`
+- `HOST:5000/api/tweets/<user>`  
+    - `user`: It's a username present in the database  
+    - Returns the count of all tweets collected by that user
 - `HOST:5000/api/likes/<user>`
+    - `user`: It's a username present in the database  
+    - Returns the count of all likes for that user
 - `HOST:5000/api/retweets/<user>`
+- `HOST:5000/api/likes/<user>`
+    - `user`: It's a username present in the database  
+    - Returns the count of all retweets for that user
 - `HOST:5000/api/followers/<user>`
+- `HOST:5000/api/likes/<user>`
+    - `user`: It's a username present in the database  
+    - Returns the count of followers (latest observation) for that user
 - `HOST:5000/api/tweets/<user>/<date>`
 - `HOST:5000/api/likes/<user>/<date>`
 - `HOST:5000/api/retweets/<user>/<date>`
