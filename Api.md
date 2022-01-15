@@ -1,4 +1,8 @@
 - `HOST:5000/api/tweets/<user>`
-- `HOST:5000/api/tweets/<user>`
-- `HOST:5000/api/tweets/<user>`
-- `HOST:5000/api/tweets/<user>`
+- `HOST:5000/api/likes/<user>`
+- `HOST:5000/api/retweets/<user>`
+- `HOST:5000/api/followers/<user>`
+- `HOST:5000/api/tweets/<user>/<date>`
+- `HOST:5000/api/likes/<user>/<date>`
+- `HOST:5000/api/retweets/<user>/<date>`
+- `HOST:5000/api/followers/<user>/<date>`
