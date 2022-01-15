@@ -11,6 +11,18 @@
     - `user`: It's a username present in the database  
     - Returns the count of followers (latest observation) for that user
 - `HOST:5000/api/tweets/<user>/<date>`
+    - `user`: It's a username present in the database
+    - `date`: Date format YYYY-MM-DD
+    - Returns the count of tweets collected by that user in the inputted day
 - `HOST:5000/api/likes/<user>/<date>`
+    - `user`: It's a username present in the database
+    - `date`: Date format YYYY-MM-DD
+    - Returns the count of likes for that user in the inputted day
 - `HOST:5000/api/retweets/<user>/<date>`
+    - `user`: It's a username present in the database
+    - `date`: Date format YYYY-MM-DD
+    - Returns the count of retweets for that user in the inputted day
 - `HOST:5000/api/followers/<user>/<date>`
+    - `user`: It's a username present in the database
+    - `date`: Date format YYYY-MM-DD
+    - Returns the count of followers for that user in the inputted day
